@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "headshot",
+      "description": "Image of Layathma Perera.",
+      "imageUrl": "/images/headshot.jpg",
+      "imageHint": "developer portrait"
+    },
+    {
+      "id": "project-k8s",
+      "description": "Abstract image representing a web project.",
+      "imageUrl": "https://images.unsplash.com/photo-1683669446316-de6eb929dc56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjbG91ZCUyMGluZnJhc3RydWN0dXJlfGVufDB8fHx8MTc2MzcyMTIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cloud infrastructure"
+    },
+    {
+      "id": "project-monitoring",
+      "description": "Abstract image for a chat application.",
+      "imageUrl": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzYzNzA5MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard analytics"
+    },
+    {
+      "id": "project-iac",
+      "description": "Abstract image for a portfolio project.",
+      "imageUrl": "https://images.unsplash.com/photo-1763568258533-d0597f86ce62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NjM4MDQzMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "automation code"
+    },
+    {
+      "id": "meet-ai",
+      "description": "MeetMind AI project image.",
+      "imageUrl": "/images/projects/meet-ai.jpeg",
+      "imageHint": "AI SaaS platform"
+    }
+  ]
+}
